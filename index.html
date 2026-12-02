@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tijo's Puthur Stores | Event & Function Rentals — Pavaratty, Kerala</title>
-  <meta name="description" content="Make Every Occasion Special with Tijo's Puthur Stores, Near Solar Hotel, Main Road, Pavaratty, Kerala. Premium rental catalogue for Weddings, Birthday Parties, Birthday Photoshoots, Engagements, Baby Showers, Housewarmings & Public Functions." />
+  <title>Tijo's Puthur Rental Center | Event & Function Rentals — Pavaratty, Kerala</title>
+  <meta name="description" content="Make Every Occasion Special with Tijo's Puthur Rental Center, Near Solar Hotel, Main Road, Pavaratty, Kerala. Premium rental catalogue for Weddings, Birthday Parties, Photoshoots, Engagements, Baby Showers, Housewarmings & Public Functions." />
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,15 +64,16 @@
   <header class="sticky top-0 z-40 glass-nav border-b border-brand-200/70">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:h-20 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
       <button onclick="navigateHome()" class="flex items-center gap-2.5 sm:gap-3 text-left group min-w-0">
-        <img src="logo.png" alt="Tijo's Puthur Stores logo"
-             class="w-14 h-14 sm:w-16 sm:h-16 object-contain shrink-0 group-hover:scale-105 transition"
-             onerror="this.style.display='none'; console.error('Logo file not found. Check that logo.png is in the same folder as index.html.');" />
+        <!-- Original Logo (Unchanged) -->
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-[#d93838] bg-white shadow-md shrink-0 group-hover:scale-105 transition flex items-center justify-center">
+          <img src="logo.png" alt="Tijo's Puthur Rental Center Logo" class="w-full h-full object-contain" />
+        </div>
         <div class="min-w-0">
-          <span class="font-serif text-xl sm:text-3xl font-bold tracking-tight text-emeraldDeep block leading-tight truncate">
-            Tijo's Puthur Stores
+          <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-emeraldDeep block leading-tight truncate">
+            Tijo's Puthur Rental Center
           </span>
           <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.15em] sm:tracking-[0.2em] text-brand-700 font-semibold block mt-0.5 truncate">
-            Pavaratty • Event &amp; Celebration Rentals
+            Pavaratty • Since 1993
           </span>
         </div>
       </button>
@@ -81,10 +82,10 @@
         <button onclick="navigateHome()" class="hidden md:inline-flex items-center px-3.5 py-2 rounded-lg text-sm font-medium text-brand-900 hover:bg-brand-100 transition">
           Occasions
         </button>
-        <a href="https://wa.me/919846185038?text=Hello%20Tijo%27s%20Puthur%20Stores%2C%20I%20would%20like%20to%20enquire%20about%20event%20rentals." target="_blank" rel="noopener"
-           class="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[#1ebe5d] text-white hover:bg-[#18a34e] shadow-sm transition">
-          <span>WhatsApp</span>
-        </a>
+        <button onclick="openCartView()" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-emeraldDeep text-brand-100 hover:bg-emerald-900 transition">
+          <span>🛒 Enquiry Cart</span>
+          <span id="cartBadge" class="hidden absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-rose-600 text-white text-[10px] font-bold flex items-center justify-center shadow">0</span>
+        </button>
         <button onclick="openAdminView()" class="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-lg text-xs sm:text-sm font-semibold border border-brand-300 bg-white text-brand-900 hover:bg-brand-100 transition">
           <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
@@ -102,15 +103,15 @@
   <footer class="bg-emeraldDeep text-brand-100 mt-16 border-t border-brand-700/40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
       <div>
-        <h3 class="font-serif text-2xl font-bold text-white">Tijo's Puthur Stores</h3>
+        <h3 class="font-serif text-2xl font-bold text-white">Tijo's Puthur Rental Center</h3>
         <p class="text-sm text-brand-200/80 mt-2 leading-relaxed">
-          Make Every Occasion Special. Curated rental decor, props, seating, lighting, and celebration essentials in Pavaratty.
+          Make Every Occasion Special since 1993. Curated rental decor, props, seating, lighting, and celebration essentials in Pavaratty.
         </p>
       </div>
       <div>
         <h4 class="text-xs font-bold uppercase tracking-wider text-brand-500 mb-3">Visit Our Store</h4>
         <p class="text-sm text-brand-100/90 leading-relaxed">
-          Tijo's Puthur Stores<br/>
+          Tijo's Puthur Rental Center<br/>
           Near Solar Hotel, Main Road,<br/>
           Pavaratty, Kerala
         </p>
@@ -118,14 +119,14 @@
       <div>
         <h4 class="text-xs font-bold uppercase tracking-wider text-brand-500 mb-3">Direct Bookings &amp; Enquiries</h4>
         <p class="text-sm text-brand-100/90">Phone: <a href="tel:+919846185038" class="underline hover:text-white">9846185038</a> / <a href="tel:+919495685038" class="underline hover:text-white">9495685038</a></p>
-        <a href="https://wa.me/919846185038?text=Hello%20Tijo%27s%20Puthur%20Stores%2C%20I%20would%20like%20to%20enquire%20about%20a%20rental." target="_blank" rel="noopener"
+        <a href="https://wa.me/919846185038?text=Hello%20Tijo%27s%20Puthur%20Rental%20Center%2C%20I%20would%20like%20to%20enquire%20about%20a%20rental." target="_blank" rel="noopener"
            class="inline-flex items-center gap-2 mt-4 px-4 py-2.5 rounded-lg bg-[#1ebe5d] text-white text-sm font-semibold hover:bg-[#18a34e] transition">
           Chat on WhatsApp (9846185038)
         </a>
       </div>
     </div>
     <div class="border-t border-white/10 py-4 px-4 text-center text-xs text-brand-200/60">
-      © 2026 Tijo's Puthur Stores, Pavaratty, Kerala. All rights reserved.
+      © 2026 Tijo's Puthur Rental Center (Since 1993), Pavaratty, Kerala. All rights reserved.
     </div>
   </footer>
 
@@ -140,7 +141,7 @@
 
   <script>
     // =========================================================================
-    // SUPABASE CONFIGURATION (Connected to your live project)
+    // SUPABASE CONFIGURATION (Connected to live project)
     // =========================================================================
     const SUPABASE_URL = 'https://wzlfxgpfoncdhfyqpyuo.supabase.co';
     const SUPABASE_KEY = 'sb_publishable_xZG0f5ZuPzc8osM3aIMi_Q_oySlrgW7';
@@ -161,25 +162,73 @@
     ];
 
     const state = {
-      view: 'home', // 'home' | 'category' | 'product' | 'admin'
+      view: 'home', // 'home' | 'category' | 'product' | 'cart' | 'admin'
       selectedCategoryId: null,
       selectedProductId: null,
       activePhotoIdx: 0,
       categories: [...DEFAULT_CATEGORIES],
       products: [],
+      cart: JSON.parse(localStorage.getItem('tijos_cart') || '[]'), // Array of { productId, quantity }
       searchQuery: '',
       onlyAvailable: false,
       sortBy: 'newest',
       adminUser: null,
       editingProductId: null,
       draftImages: [],
-      loading: false,
+      loading: true,
       dbConnected: false,
       adminTab: 'products'
     };
 
+    function saveCart() {
+      localStorage.setItem('tijos_cart', JSON.stringify(state.cart));
+      updateCartBadge();
+    }
+
+    function updateCartBadge() {
+      const badge = document.getElementById('cartBadge');
+      if (!badge) return;
+      const totalItems = state.cart.reduce((sum, item) => sum + item.quantity, 0);
+      if (totalItems > 0) {
+        badge.textContent = totalItems;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function addToCart(prodId, qty = 1) {
+      const existing = state.cart.find(i => i.productId === prodId);
+      if (existing) {
+        existing.quantity += qty;
+      } else {
+        state.cart.push({ productId: prodId, quantity: qty });
+      }
+      saveCart();
+      showToast('Added to Enquiry Cart!');
+    }
+
+    function updateCartItemQty(prodId, delta) {
+      const item = state.cart.find(i => i.productId === prodId);
+      if (!item) return;
+      item.quantity += delta;
+      if (item.quantity <= 0) {
+        state.cart = state.cart.filter(i => i.productId !== prodId);
+      }
+      saveCart();
+      render();
+    }
+
+    function removeFromCart(prodId) {
+      state.cart = state.cart.filter(i => i.productId !== prodId);
+      saveCart();
+      showToast('Item removed from cart');
+      render();
+    }
+
     function showToast(msg) {
       const el = document.getElementById('toast');
+      if (!el) return;
       el.textContent = msg;
       el.classList.remove('hidden');
       clearTimeout(window._toastTimer);
@@ -193,7 +242,7 @@
 
     function buildWhatsAppLink(productName, categoryName = '') {
       const catPart = categoryName ? ` for ${categoryName}` : '';
-      const msg = `Hello Tijo's Puthur Stores, I would like to enquire about renting "${productName}"${catPart}. Please share availability and details.`;
+      const msg = `Hello Tijo's Puthur Rental Center, I would like to enquire about renting "${productName}"${catPart}. Please share availability and details.`;
       return `https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(msg)}`;
     }
 
@@ -214,6 +263,7 @@
         console.warn('Auth session check:', e);
       }
       await loadCatalogData();
+      updateCartBadge();
     }
 
     async function loadCatalogData() {
@@ -248,6 +298,7 @@
       }
       state.loading = false;
       render();
+      updateCartBadge();
     }
 
     // =========================================================================
@@ -278,6 +329,12 @@
       render();
     }
 
+    function openCartView() {
+      state.view = 'cart';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    }
+
     function openAdminView() {
       state.view = 'admin';
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -298,11 +355,12 @@
     // =========================================================================
     function render() {
       const app = document.getElementById('app');
+      if (!app) return;
       if (state.loading) {
         app.innerHTML = `
           <div class="max-w-7xl mx-auto px-4 py-24 text-center">
             <div class="inline-block w-10 h-10 border-4 border-brand-500 border-t-transparent rounded-full animate-spin"></div>
-            <p class="mt-4 text-brand-700 font-medium">Loading Tijo's Puthur Stores Catalogue...</p>
+            <p class="mt-4 text-brand-700 font-medium">Loading Tijo's Puthur Rental Center Catalogue...</p>
           </div>`;
         return;
       }
@@ -310,6 +368,7 @@
       if (state.view === 'home') renderHome(app);
       else if (state.view === 'category') renderCategory(app);
       else if (state.view === 'product') renderProductDetail(app);
+      else if (state.view === 'cart') renderCart(app);
       else if (state.view === 'admin') renderAdmin(app);
     }
 
@@ -346,13 +405,13 @@
           <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#c59b3c_1px,transparent_1px)] [background-size:20px_20px]"></div>
           <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10 text-center">
             <span class="inline-block px-3.5 py-1 rounded-full bg-brand-500/20 border border-brand-500/40 text-brand-200 text-xs font-semibold uppercase tracking-widest mb-4">
-              Pavaratty's Trusted Event Rental House
+              Pavaratty's Trusted Event Rental Center (Since 1993)
             </span>
             <h1 class="font-serif text-4xl sm:text-6xl font-bold tracking-tight text-white max-w-3xl mx-auto leading-[1.1]">
               Make Every Occasion Special
             </h1>
             <p class="mt-4 text-base sm:text-lg text-brand-100/90 max-w-2xl mx-auto leading-relaxed">
-              Select your celebration below to view curated rental collections, authentic product photographs, and instant WhatsApp booking from Tijo's Puthur Stores.
+              Select your celebration below to view curated rental collections, authentic product photographs, and submit your complete WhatsApp enquiry.
             </p>
           </div>
         </section>
@@ -377,7 +436,6 @@
       const cat = state.categories.find(c => c.id === state.selectedCategoryId) || state.categories[0];
       if (!cat) return navigateHome();
 
-      // STRICT FUNCTION FILTER: ONLY products explicitly assigned to this function
       let items = state.products.filter(p => Array.isArray(p.functions) && p.functions.includes(cat.id));
 
       if (state.searchQuery.trim()) {
@@ -460,10 +518,10 @@
                             class="px-3.5 py-2.5 rounded-xl border border-emeraldDeep text-emeraldDeep text-sm font-semibold hover:bg-emeraldDeep hover:text-white transition">
                       View Details
                     </button>
-                    <a href="${buildWhatsAppLink(prod.name, cat.name)}" target="_blank" rel="noopener"
-                       class="px-3.5 py-2.5 rounded-xl bg-[#1ebe5d] text-white text-sm font-semibold hover:bg-[#18a34e] transition text-center">
-                      Enquiry
-                    </a>
+                    <button onclick="addToCart('${escapeHtml(prod.id)}', 1)"
+                            class="px-3.5 py-2.5 rounded-xl bg-emeraldDeep text-white text-sm font-semibold hover:bg-emerald-900 transition text-center">
+                      + Add to Enquiry
+                    </button>
                   </div>
                 </div>
               </div>`;
@@ -576,7 +634,7 @@
                 <div class="mt-5">
                   <h3 class="text-xs font-bold uppercase tracking-wider text-brand-600 mb-2">Description &amp; Specifications</h3>
                   <p class="text-sm sm:text-base text-brand-900/90 leading-relaxed whitespace-pre-line">
-                    ${escapeHtml(prod.description || "Contact Tijo's Puthur Stores for full dimensions, setup requirements, and package options.")}
+                    ${escapeHtml(prod.description || "Contact Tijo's Puthur Rental Center for full dimensions, setup requirements, and package options.")}
                   </p>
                 </div>
 
@@ -595,18 +653,164 @@
               </div>
 
               <div class="mt-8 pt-6 border-t border-brand-100 space-y-3">
+                <button onclick="addToCart('${escapeHtml(prod.id)}', 1); openCartView();"
+                        class="w-full py-4 px-6 rounded-2xl bg-emeraldDeep hover:bg-emerald-900 text-white font-bold text-base shadow-lg flex items-center justify-center gap-2 transition">
+                  <span>Add to Enquiry &amp; Checkout</span>
+                </button>
                 <a href="${buildWhatsAppLink(prod.name, currentCat ? currentCat.name : '')}" target="_blank" rel="noopener"
-                   class="w-full py-4 px-6 rounded-2xl bg-[#1ebe5d] hover:bg-[#18a34e] text-white font-bold text-base shadow-lg flex items-center justify-center gap-2 transition">
-                  <span>Enquire on WhatsApp (9846185038)</span>
+                   class="w-full py-3 px-6 rounded-2xl bg-[#1ebe5d] hover:bg-[#18a34e] text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+                  <span>Quick WhatsApp Enquiry</span>
                 </a>
-                <p class="text-xs text-center text-brand-700">
-                  Or call directly: <a href="tel:+919846185038" class="font-semibold underline">9846185038</a> / <a href="tel:+919495685038" class="font-semibold underline">9495685038</a>
-                </p>
               </div>
             </div>
           </div>
         </div>
       `;
+    }
+
+    function renderCart(container) {
+      const itemsWithDetails = state.cart.map(cartItem => {
+        const prod = state.products.find(p => p.id === cartItem.productId);
+        return { ...cartItem, product: prod };
+      }).filter(i => i.product);
+
+      const todayStr = new Date().toISOString().split('T')[0];
+
+      container.innerHTML = `
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <button onclick="navigateHome()" class="text-sm font-semibold text-emeraldDeep hover:text-brand-600 inline-flex items-center gap-1 mb-6">
+            ← Continue Browsing Rentals
+          </button>
+
+          <h1 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep mb-2">Customer Enquiry Form</h1>
+          <p class="text-sm text-brand-700 mb-8">Review your selected products, quantities, and submit your event details directly to our WhatsApp number (9846185038).</p>
+
+          ${itemsWithDetails.length === 0 ? `
+            <div class="bg-white rounded-3xl border border-brand-200 p-12 text-center shadow-sm">
+              <div class="w-16 h-16 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center mx-auto text-3xl mb-4">🛒</div>
+              <h2 class="font-serif text-2xl font-bold text-emeraldDeep">Your Enquiry Cart is Empty</h2>
+              <p class="text-sm text-brand-700 mt-2 max-w-md mx-auto">Explore our categories and add rental products with quantities to send a combined WhatsApp enquiry.</p>
+              <button onclick="navigateHome()" class="mt-6 px-6 py-3 rounded-xl bg-emeraldDeep text-white text-sm font-bold hover:bg-emerald-900 transition">
+                Browse Occasions
+              </button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <!-- Selected Products List -->
+              <div class="lg:col-span-1 space-y-4">
+                <h3 class="font-serif text-xl font-bold text-emeraldDeep">Selected Products (${itemsWithDetails.length})</h3>
+                <div class="bg-white rounded-2xl border border-brand-200 p-4 space-y-4 shadow-sm">
+                  ${itemsWithDetails.map(item => {
+                    const thumb = item.product.images?.[0] || '';
+                    const itemTotal = Number(item.product.price) * item.quantity;
+                    return `
+                      <div class="flex items-center gap-3 pb-3.5 border-b border-brand-100 last:border-0 last:pb-0">
+                        <img src="${escapeHtml(thumb)}" alt="" class="w-16 h-16 rounded-xl object-cover bg-brand-100 shrink-0" />
+                        <div class="min-w-0 flex-1">
+                          <h4 class="font-bold text-sm text-emeraldDeep truncate">${escapeHtml(item.product.name)}</h4>
+                          <p class="text-xs text-brand-700 font-medium">₹${Number(item.product.price).toLocaleString('en-IN')} / unit</p>
+                          <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center border border-brand-200 rounded-lg overflow-hidden bg-brand-50">
+                              <button onclick="updateCartItemQty('${escapeHtml(item.productId)}', -1)" class="px-2 py-0.5 text-xs font-bold hover:bg-brand-200">-</button>
+                              <span class="px-2.5 py-0.5 text-xs font-bold">${item.quantity}</span>
+                              <button onclick="updateCartItemQty('${escapeHtml(item.productId)}', 1)" class="px-2 py-0.5 text-xs font-bold hover:bg-brand-200">+</button>
+                            </div>
+                            <button onclick="removeFromCart('${escapeHtml(item.productId)}')" class="text-xs text-rose-600 font-semibold hover:underline">Remove</button>
+                          </div>
+                        </div>
+                      </div>`;
+                  }).join('')}
+
+                  <div class="pt-3 border-t border-brand-200 flex items-center justify-between text-sm font-bold text-emeraldDeep">
+                    <span>Estimated Subtotal:</span>
+                    <span>₹${itemsWithDetails.reduce((sum, i) => sum + (Number(i.product.price) * i.quantity), 0).toLocaleString('en-IN')}</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Enquiry Details Form -->
+              <div class="lg:col-span-2">
+                <div class="bg-white rounded-3xl border border-brand-200 p-6 sm:p-8 shadow-sm">
+                  <h3 class="font-serif text-2xl font-bold text-emeraldDeep mb-6">Enter Your Booking &amp; Function Details</h3>
+
+                  <form onsubmit="handleSendWhatsAppEnquiry(event)" class="space-y-5">
+                    <div>
+                      <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Customer Full Name *</label>
+                      <input id="enqName" type="text" required placeholder="e.g. Rajesh Kumar"
+                             class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep" />
+                    </div>
+
+                    <div>
+                      <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Full Address (Pavaratty / Kerala) *</label>
+                      <textarea id="enqAddress" rows="2" required placeholder="House name, Street, Landmark, Pavaratty..."
+                                class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep"></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Function Date *</label>
+                        <input id="enqDate" type="date" required min="${todayStr}"
+                               class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep" />
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Function Type *</label>
+                        <select id="enqType" required class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm bg-white focus:outline-none focus:border-emeraldDeep">
+                          <option value="">Select Function Type</option>
+                          ${state.categories.map(c => `<option value="${escapeHtml(c.name)}">${escapeHtml(c.name)}</option>`).join('')}
+                          <option value="Other Function">Other Function</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="pt-4">
+                      <button type="submit"
+                              class="w-full py-4 px-6 rounded-2xl bg-[#1ebe5d] hover:bg-[#18a34e] text-white font-bold text-base shadow-xl flex items-center justify-center gap-3 transition">
+                        <span>Send WhatsApp Enquiry to 9846185038</span>
+                      </button>
+                      <p class="text-xs text-center text-brand-700 mt-3">
+                        Clicking this will instantly open WhatsApp with your complete enquiry formatted and ready to send!
+                      </p>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    function handleSendWhatsAppEnquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('enqName').value.trim();
+      const address = document.getElementById('enqAddress').value.trim();
+      const date = document.getElementById('enqDate').value;
+      const type = document.getElementById('enqType').value;
+
+      if (!name || !address || !date || !type) {
+        return showToast('Please fill in all required fields.');
+      }
+
+      if (state.cart.length === 0) {
+        return showToast('Your cart is empty.');
+      }
+
+      const itemsDetails = state.cart.map(cartItem => {
+        const prod = state.products.find(p => p.id === cartItem.productId);
+        return prod ? `• ${prod.name} (Qty: ${cartItem.quantity})` : null;
+      }).filter(Boolean).join('\n');
+
+      const message = `Hello Tijo's Puthur Rental Center,\n\nI would like to enquire about event rentals for my upcoming function.\n\n` +
+        `👤 *Customer Name:* ${name}\n` +
+        `📍 *Full Address:* ${address}\n` +
+        `📅 *Function Date:* ${date}\n` +
+        `🎉 *Function Type:* ${type}\n\n` +
+        `📦 *Selected Products & Quantities:*\n${itemsDetails}\n\n` +
+        `Please confirm availability and rental pricing. Thank you!`;
+
+      const waUrl = `https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank');
+      showToast('Opening WhatsApp with your enquiry...');
     }
 
     // =========================================================================
@@ -629,7 +833,7 @@
           return;
         }
         state.adminUser = data.user;
-        showToast("Welcome back to Tijo's Puthur Stores Admin!");
+        showToast("Welcome back to Tijo's Puthur Rental Center Admin!");
         await loadCatalogData();
       } catch (err) {
         showToast('Network error: ' + err.message);
