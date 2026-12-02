@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tijo's Puthur Stores Rental center | Event & Function Rentals — Pavaratty, Kerala</title>
+  <meta name="description" content="Make Every Occasion Special with Tijo's Puthur Stores Rental center, Near Solar Hotel, Main Road, Pavaratty, Kerala. Premium rental catalogue for Weddings, Birthday Parties, Photoshoots, Engagements, Baby Showers, Housewarmings & Public Functions." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#fdfbf7',
+              100: '#f8f2e6',
+              200: '#efe2c6',
+              500: '#c59b3c',
+              600: '#a87f28',
+              700: '#85611d',
+              800: '#4a3512',
+              900: '#1f1912',
+            },
+            emeraldDeep: '#103b31',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #fdfbf7; color: #1f1912; }
+    .glass-nav { background: rgba(253, 251, 247, 0.94); backdrop-filter: blur(12px); }
+    .card-hover { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -12px rgba(31, 25, 18, 0.14); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- Top Store Bar -->
+  <div class="bg-emeraldDeep text-brand-100 text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span>📍 Near Solar Hotel, Main Road, Pavaratty, Kerala</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919846185038" class="hover:text-white transition">📞 9846185038</a>
+        <span>/</span>
+        <a href="tel:+919495685038" class="hover:text-white transition">9495685038</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-brand-200/70">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:h-20 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+      <button onclick="navigateHome()" class="flex items-center gap-2.5 sm:gap-3 text-left group min-w-0">
+        <!-- Original Logo (Unchanged) -->
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-[#d93838] bg-white shadow-md shrink-0 group-hover:scale-105 transition flex items-center justify-center">
+          <img src="logo.png" alt="Tijo's Puthur Stores Rental center Logo" class="w-full h-full object-contain" />
+        </div>
+        <div class="min-w-0">
+          <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-emeraldDeep block leading-tight truncate">
+            Tijo's Puthur Stores Rental center
+          </span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.15em] sm:tracking-[0.2em] text-brand-700 font-semibold block mt-0.5 truncate">
+            Pavaratty • Since 1993
+          </span>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-1.5 sm:gap-3 shrink-0">
+        <button onclick="navigateHome()" class="hidden md:inline-flex items-center px-3.5 py-2 rounded-lg text-sm font-medium text-brand-900 hover:bg-brand-100 transition">
+          Occasions
+        </button>
+        <button onclick="openCartView()" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-emeraldDeep text-brand-100 hover:bg-emerald-900 transition">
+          <span>🛒 Enquiry Cart</span>
+          <span id="cartBadge" class="hidden absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-rose-600 text-white text-[10px] font-bold flex items-center justify-center shadow">0</span>
+        </button>
+        <button onclick="openAdminView()" class="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-lg text-xs sm:text-sm font-semibold border border-brand-300 bg-white text-brand-900 hover:bg-brand-100 transition">
+          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+          </svg>
+          <span>Admin</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="app" class="flex-1"></main>
+
+  <!-- Footer -->
+  <footer class="bg-emeraldDeep text-brand-100 mt-16 border-t border-brand-700/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-white">Tijo's Puthur Stores Rental center</h3>
+        <p class="text-sm text-brand-200/80 mt-2 leading-relaxed">
+          Make Every Occasion Special since 1993. Curated rental decor, props, seating, lighting, and celebration essentials in Pavaratty.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-brand-500 mb-3">Visit Our Store</h4>
+        <p class="text-sm text-brand-100/90 leading-relaxed">
+          Tijo's Puthur Stores Rental center<br/>
+          Near Solar Hotel, Main Road,<br/>
+          Pavaratty, Kerala
+        </p>
+      </div>
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-brand-500 mb-3">Direct Bookings &amp; Enquiries</h4>
+        <p class="text-sm text-brand-100/90">Phone: <a href="tel:+919846185038" class="underline hover:text-white">9846185038</a> / <a href="tel:+919495685038" class="underline hover:text-white">9495685038</a></p>
+        <a href="https://wa.me/919495685038?text=Hello%20Tijo%27s%20Puthur%20Rental%20Center%2C%20I%20would%20like%20to%20enquire%20about%20a%20rental." target="_blank" rel="noopener"
+           class="inline-flex items-center gap-2 mt-4 px-4 py-2.5 rounded-lg bg-[#1ebe5d] text-white text-sm font-semibold hover:bg-[#18a34e] transition">
+          Chat on WhatsApp (9495685038)
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-4 px-4 text-center text-xs text-brand-200/60">
+      © 2026 Tijo's Puthur Stores Rental center (Since 1993), Pavaratty, Kerala. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/90 flex items-center justify-center p-4" onclick="closeLightbox()">
+    <button class="absolute top-5 right-5 text-white text-3xl font-bold px-3 py-1 rounded-lg bg-white/10 hover:bg-white/20" onclick="closeLightbox()">×</button>
+    <img id="lightboxImg" src="" alt="Full preview" class="max-h-[88vh] max-w-[92vw] rounded-xl object-contain shadow-2xl" onclick="event.stopPropagation()" />
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 left-5 sm:left-auto z-50 hidden bg-emeraldDeep text-white px-4 py-3 rounded-xl shadow-xl border border-brand-500/40 text-sm font-medium text-center sm:text-left"></div>
+
+  <script>
+    // =========================================================================
+    // SUPABASE CONFIGURATION (Connected to live project)
+    // =========================================================================
+    const SUPABASE_URL = 'https://wzlfxgpfoncdhfyqpyuo.supabase.co';
+    const SUPABASE_KEY = 'sb_publishable_xZG0f5ZuPzc8osM3aIMi_Q_oySlrgW7';
+    const SHOP_WHATSAPP = '919495685038';
+    const STORAGE_BUCKET = 'product-photos';
+
+    const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+    const DEFAULT_CATEGORIES = [
+      { id: 'wedding', name: 'Wedding', tagline: 'Mandaps, brass lamps, seating & royal stage decor', image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80' },
+      { id: 'birthday-party', name: 'Birthday Party', tagline: 'Backdrops, cake tables, arches & party props', image: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80' },
+      { id: 'birthday-photoshoot', name: 'Birthday Photoshoot', tagline: 'Themed studio props, milestone numbers & mini seating', image: 'https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=900&q=80' },
+      { id: 'engagement', name: 'Engagement', tagline: 'Floral rings, couple sofas & elegant welcome boards', image: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80' },
+      { id: 'baby-shower', name: 'Baby Shower', tagline: 'Pastel cradles, floral swings & welcome frames', image: 'https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=900&q=80' },
+      { id: 'housewarming', name: 'Housewarming', tagline: 'Traditional nilavilakku, entrance arches & dining setups', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80' },
+      { id: 'public-functions', name: 'Public Functions', tagline: 'Podiums, sound essentials, shamianas & VIP seating', image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=80' },
+      { id: 'other-functions', name: 'Other Functions', tagline: 'Anniversaries, naming ceremonies & custom gatherings', image: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80' }
+    ];
+
+    const state = {
+      view: 'home', // 'home' | 'category' | 'product' | 'cart' | 'admin'
+      selectedCategoryId: null,
+      selectedProductId: null,
+      activePhotoIdx: 0,
+      categories: [...DEFAULT_CATEGORIES],
+      products: [],
+      cart: JSON.parse(localStorage.getItem('tijos_cart') || '[]'), // Array of { productId, quantity }
+      searchQuery: '',
+      onlyAvailable: false,
+      sortBy: 'newest',
+      adminUser: null,
+      editingProductId: null,
+      draftImages: [],
+      loading: true,
+      dbConnected: false,
+      adminTab: 'products'
+    };
+
+    function saveCart() {
+      localStorage.setItem('tijos_cart', JSON.stringify(state.cart));
+      updateCartBadge();
+    }
+
+    function updateCartBadge() {
+      const badge = document.getElementById('cartBadge');
+      if (!badge) return;
+      const totalItems = state.cart.reduce((sum, item) => sum + item.quantity, 0);
+      if (totalItems > 0) {
+        badge.textContent = totalItems;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function addToCart(prodId, qty = 1) {
+      const existing = state.cart.find(i => i.productId === prodId);
+      if (existing) {
+        existing.quantity += qty;
+      } else {
+        state.cart.push({ productId: prodId, quantity: qty });
+      }
+      saveCart();
+      showToast('Added to Enquiry Cart!');
+    }
+
+    function updateCartItemQty(prodId, delta) {
+      const item = state.cart.find(i => i.productId === prodId);
+      if (!item) return;
+      item.quantity += delta;
+      if (item.quantity <= 0) {
+        state.cart = state.cart.filter(i => i.productId !== prodId);
+      }
+      saveCart();
+      render();
+    }
+
+    function removeFromCart(prodId) {
+      state.cart = state.cart.filter(i => i.productId !== prodId);
+      saveCart();
+      showToast('Item removed from cart');
+      render();
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 4000);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[m]));
+    }
+
+    function buildWhatsAppLink(productName, categoryName = '') {
+      const catPart = categoryName ? ` for ${categoryName}` : '';
+      const msg = `Hello Tijo's Puthur Stores Rental center, I would like to enquire about renting "${productName}"${catPart}. Please share availability and details.`;
+      return `https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(msg)}`;
+    }
+
+    // =========================================================================
+    // DATA LOADING & SYNC
+    // =========================================================================
+    async function initApp() {
+      render();
+      try {
+        const { data: sessionData } = await supabaseClient.auth.getSession();
+        state.adminUser = sessionData?.session?.user || null;
+
+        supabaseClient.auth.onAuthStateChange((_event, session) => {
+          state.adminUser = session?.user || null;
+          if (state.view === 'admin') render();
+        });
+      } catch (e) {
+        console.warn('Auth session check:', e);
+      }
+      await loadCatalogData();
+      updateCartBadge();
+    }
+
+    async function loadCatalogData() {
+      try {
+        const [{ data: cats, error: catErr }, { data: prods, error: prodErr }] = await Promise.all([
+          supabaseClient.from('categories').select('*').order('created_at', { ascending: true }),
+          supabaseClient.from('products').select('*').order('created_at', { ascending: false })
+        ]);
+
+        if (catErr || prodErr) {
+          console.warn('Database query note:', catErr || prodErr);
+          state.dbConnected = false;
+          state.categories = [...DEFAULT_CATEGORIES];
+          state.products = [];
+        } else {
+          state.dbConnected = true;
+          if (!cats || cats.length === 0) {
+            state.categories = [...DEFAULT_CATEGORIES];
+            if (state.adminUser) {
+              await supabaseClient.from('categories').upsert(DEFAULT_CATEGORIES);
+            }
+          } else {
+            state.categories = cats;
+          }
+          state.products = prods || [];
+        }
+      } catch (e) {
+        console.error(e);
+        state.dbConnected = false;
+        state.categories = [...DEFAULT_CATEGORIES];
+        state.products = [];
+      }
+      state.loading = false;
+      render();
+      updateCartBadge();
+    }
+
+    // =========================================================================
+    // NAVIGATION
+    // =========================================================================
+    function navigateHome() {
+      state.view = 'home';
+      state.selectedCategoryId = null;
+      state.selectedProductId = null;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    }
+
+    function openCategory(catId) {
+      state.view = 'category';
+      state.selectedCategoryId = catId;
+      state.searchQuery = '';
+      state.onlyAvailable = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    }
+
+    function openProduct(prodId) {
+      state.view = 'product';
+      state.selectedProductId = prodId;
+      state.activePhotoIdx = 0;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    }
+
+    function openCartView() {
+      state.view = 'cart';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    }
+
+    function openAdminView() {
+      state.view = 'admin';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // RENDER VIEWS
+    // =========================================================================
+    function render() {
+      const app = document.getElementById('app');
+      if (!app) return;
+      if (state.loading) {
+        app.innerHTML = `
+          <div class="max-w-7xl mx-auto px-4 py-24 text-center">
+            <div class="inline-block w-10 h-10 border-4 border-brand-500 border-t-transparent rounded-full animate-spin"></div>
+            <p class="mt-4 text-brand-700 font-medium">Loading Tijo's Puthur Stores Rental center Catalogue...</p>
+          </div>`;
+        return;
+      }
+
+      if (state.view === 'home') renderHome(app);
+      else if (state.view === 'category') renderCategory(app);
+      else if (state.view === 'product') renderProductDetail(app);
+      else if (state.view === 'cart') renderCart(app);
+      else if (state.view === 'admin') renderAdmin(app);
+    }
+
+    function renderHome(container) {
+      const cardsHtml = state.categories.map(cat => {
+        const count = state.products.filter(p => Array.isArray(p.functions) && p.functions.includes(cat.id)).length;
+        return `
+          <div onclick="openCategory('${escapeHtml(cat.id)}')"
+               class="group cursor-pointer bg-white rounded-2xl overflow-hidden border border-brand-200/80 shadow-sm card-hover flex flex-col">
+            <div class="relative h-56 overflow-hidden bg-brand-100">
+              <img src="${escapeHtml(cat.image || DEFAULT_CATEGORIES[0].image)}" alt="${escapeHtml(cat.name)}" loading="lazy"
+                   class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-semibold bg-white/95 text-emeraldDeep shadow">
+                ${count} ${count === 1 ? 'Item' : 'Items'}
+              </span>
+              <div class="absolute bottom-4 left-4 right-4">
+                <h3 class="font-serif text-2xl font-bold text-white leading-tight">${escapeHtml(cat.name)}</h3>
+              </div>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between">
+              <p class="text-sm text-brand-800/80 line-clamp-2">${escapeHtml(cat.tagline || 'Explore curated rental items for ' + cat.name)}</p>
+              <div class="mt-4 pt-3 border-t border-brand-100 flex items-center justify-between text-sm font-semibold text-emeraldDeep group-hover:text-brand-600 transition">
+                <span>Browse ${escapeHtml(cat.name)} Rentals</span>
+                <span>→</span>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+
+      container.innerHTML = `
+        <!-- Hero Banner -->
+        <section class="relative bg-emeraldDeep text-white overflow-hidden">
+          <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#c59b3c_1px,transparent_1px)] [background-size:20px_20px]"></div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10 text-center">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-500/20 border border-brand-500/40 text-brand-200 text-xs font-semibold uppercase tracking-widest mb-4">
+              Pavaratty's Trusted Event Rental Center (Since 1993)
+            </span>
+            <h1 class="font-serif text-4xl sm:text-6xl font-bold tracking-tight text-white max-w-3xl mx-auto leading-[1.1]">
+              Make Every Occasion Special
+            </h1>
+            <p class="mt-4 text-base sm:text-lg text-brand-100/90 max-w-2xl mx-auto leading-relaxed">
+              Select your celebration below to view curated rental collections, authentic product photographs, and submit your complete WhatsApp enquiry.
+            </p>
+          </div>
+        </section>
+
+        <!-- Function Selection Grid -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+            <div>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep">Choose Your Occasion</h2>
+              <p class="text-sm text-brand-700 mt-1">Click any function below to see only the rental items prepared for that event.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            ${cardsHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderCategory(container) {
+      const cat = state.categories.find(c => c.id === state.selectedCategoryId) || state.categories[0];
+      if (!cat) return navigateHome();
+
+      let items = state.products.filter(p => Array.isArray(p.functions) && p.functions.includes(cat.id));
+
+      if (state.searchQuery.trim()) {
+        const q = state.searchQuery.trim().toLowerCase();
+        items = items.filter(p =>
+          (p.name && p.name.toLowerCase().includes(q)) ||
+          (p.description && p.description.toLowerCase().includes(q))
+        );
+      }
+      if (state.onlyAvailable) {
+        items = items.filter(p => p.available);
+      }
+      if (state.sortBy === 'price-low') {
+        items = [...items].sort((a, b) => Number(a.price) - Number(b.price));
+      } else if (state.sortBy === 'price-high') {
+        items = [...items].sort((a, b) => Number(b.price) - Number(a.price));
+      }
+
+      const categoryPills = state.categories.map(c => {
+        const active = c.id === cat.id;
+        return `<button onclick="openCategory('${escapeHtml(c.id)}')"
+          class="whitespace-nowrap px-4 py-2 rounded-full text-sm font-semibold transition ${active ? 'bg-emeraldDeep text-white shadow' : 'bg-white text-brand-800 border border-brand-200 hover:bg-brand-100'}">
+          ${escapeHtml(c.name)}
+        </button>`;
+      }).join('');
+
+      const productsGrid = items.length === 0 ? `
+        <div class="bg-white rounded-2xl border border-brand-200 p-12 text-center my-6">
+          <div class="w-14 h-14 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center mx-auto text-2xl mb-3">📦</div>
+          <h3 class="font-serif text-2xl font-bold text-emeraldDeep">No Products Listed Under ${escapeHtml(cat.name)} Yet</h3>
+          <p class="text-sm text-brand-700 max-w-md mx-auto mt-2">
+            We only show items specifically assigned to ${escapeHtml(cat.name)}. Contact us on WhatsApp for custom arrangements or check back soon.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+            <button onclick="navigateHome()" class="px-5 py-2.5 rounded-xl border border-brand-300 text-sm font-semibold text-brand-900 hover:bg-brand-100">
+              ← Back to All Functions
+            </button>
+            <a href="${buildWhatsAppLink(cat.name + ' Rental Items', cat.name)}" target="_blank" rel="noopener"
+               class="px-5 py-2.5 rounded-xl bg-[#1ebe5d] text-white text-sm font-semibold hover:bg-[#18a34e]">
+              Ask on WhatsApp
+            </a>
+          </div>
+        </div>
+      ` : `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+          ${items.map(prod => {
+            const thumb = (Array.isArray(prod.images) && prod.images.length > 0) ? prod.images[0] : '';
+            const photoCount = Array.isArray(prod.images) ? prod.images.length : 0;
+            return `
+              <div class="bg-white rounded-2xl overflow-hidden border border-brand-200/90 shadow-sm card-hover flex flex-col">
+                <div onclick="openProduct('${escapeHtml(prod.id)}')" class="relative h-64 bg-brand-100 cursor-pointer overflow-hidden group">
+                  ${thumb
+                    ? `<img src="${escapeHtml(thumb)}" alt="${escapeHtml(prod.name)}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />`
+                    : `<div class="w-full h-full flex items-center justify-center text-brand-600 text-sm">No Photo Uploaded</div>`
+                  }
+                  <div class="absolute top-3 left-3">
+                    <span class="px-2.5 py-1 rounded-full text-xs font-bold shadow-sm ${prod.available ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'}">
+                      ${prod.available ? 'Available' : 'Currently Booked'}
+                    </span>
+                  </div>
+                  ${photoCount > 1 ? `
+                    <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/70 text-white text-xs font-medium">
+                      📷 ${photoCount} Photos
+                    </span>` : ''}
+                </div>
+
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                  <div>
+                    <h3 onclick="openProduct('${escapeHtml(prod.id)}')" class="font-serif text-2xl font-bold text-emeraldDeep hover:text-brand-600 cursor-pointer leading-snug">
+                      ${escapeHtml(prod.name)}
+                    </h3>
+                    <p class="mt-1.5 text-lg font-bold text-brand-700">
+                      ₹${Number(prod.price).toLocaleString('en-IN')} <span class="text-xs font-normal text-brand-600">/ ${escapeHtml(prod.unit || 'per day')}</span>
+                    </p>
+                    <p class="mt-2 text-sm text-brand-800/80 line-clamp-2">${escapeHtml(prod.description || '')}</p>
+                  </div>
+
+                  <div class="mt-5 pt-4 border-t border-brand-100 grid grid-cols-2 gap-2.5">
+                    <button onclick="openProduct('${escapeHtml(prod.id)}')"
+                            class="px-3.5 py-2.5 rounded-xl border border-emeraldDeep text-emeraldDeep text-sm font-semibold hover:bg-emeraldDeep hover:text-white transition">
+                      View Details
+                    </button>
+                    <button onclick="addToCart('${escapeHtml(prod.id)}', 1)"
+                            class="px-3.5 py-2.5 rounded-xl bg-emeraldDeep text-white text-sm font-semibold hover:bg-emerald-900 transition text-center">
+                      + Add to Enquiry
+                    </button>
+                  </div>
+                </div>
+              </div>`;
+          }).join('')}
+        </div>
+      `;
+
+      container.innerHTML = `
+        <div class="bg-brand-100/70 border-b border-brand-200">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <button onclick="navigateHome()" class="text-sm font-semibold text-emeraldDeep hover:text-brand-600 inline-flex items-center gap-1 mb-3">
+              ← Back to All Occasions
+            </button>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+              <div>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-emeraldDeep">${escapeHtml(cat.name)}</h1>
+                <p class="text-sm sm:text-base text-brand-800/80 mt-1">${escapeHtml(cat.tagline || '')}</p>
+              </div>
+              <span class="self-start md:self-auto px-3.5 py-1.5 rounded-full bg-white border border-brand-200 text-xs font-bold text-emeraldDeep">
+                Showing ${items.length} ${items.length === 1 ? 'Product' : 'Products'} for ${escapeHtml(cat.name)}
+              </span>
+            </div>
+
+            <!-- Horizontal Function Switcher -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-5 pb-1">
+              ${categoryPills}
+            </div>
+          </div>
+        </div>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <!-- Search & Filter Bar -->
+          <div class="bg-white p-4 rounded-2xl border border-brand-200 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+            <input type="text" value="${escapeHtml(state.searchQuery)}" oninput="state.searchQuery=this.value; render();"
+                   placeholder="Search ${escapeHtml(cat.name)} items..."
+                   class="flex-1 px-4 py-2.5 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep" />
+            <div class="flex flex-wrap items-center gap-3">
+              <label class="inline-flex items-center gap-2 text-sm font-medium text-brand-900 cursor-pointer">
+                <input type="checkbox" ${state.onlyAvailable ? 'checked' : ''} onchange="state.onlyAvailable=this.checked; render();" class="rounded text-emeraldDeep" />
+                Available only
+              </label>
+              <select onchange="state.sortBy=this.value; render();" class="px-3 py-2.5 rounded-xl border border-brand-200 text-sm bg-white">
+                <option value="newest" ${state.sortBy === 'newest' ? 'selected' : ''}>Newest First</option>
+                <option value="price-low" ${state.sortBy === 'price-low' ? 'selected' : ''}>Price: Low to High</option>
+                <option value="price-high" ${state.sortBy === 'price-high' ? 'selected' : ''}>Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          ${productsGrid}
+        </section>
+      `;
+    }
+
+    function renderProductDetail(container) {
+      const prod = state.products.find(p => p.id === state.selectedProductId);
+      if (!prod) return navigateHome();
+
+      const images = Array.isArray(prod.images) && prod.images.length > 0 ? prod.images : [];
+      const activeImg = images[state.activePhotoIdx] || images[0] || '';
+      const currentCat = state.categories.find(c => c.id === state.selectedCategoryId);
+      const assignedCats = state.categories.filter(c => Array.isArray(prod.functions) && prod.functions.includes(c.id));
+
+      container.innerHTML = `
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <button onclick="${currentCat ? `openCategory('${escapeHtml(currentCat.id)}')` : 'navigateHome()'}"
+                  class="text-sm font-semibold text-emeraldDeep hover:text-brand-600 inline-flex items-center gap-1 mb-6">
+            ← Back to ${currentCat ? escapeHtml(currentCat.name) : 'Occasions'}
+          </button>
+
+          <div class="bg-white rounded-3xl border border-brand-200 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-2">
+            <!-- Gallery -->
+            <div class="p-4 sm:p-6 bg-brand-50/70 flex flex-col">
+              <div class="relative aspect-[4/3] rounded-2xl overflow-hidden bg-brand-100 border border-brand-200">
+                ${activeImg
+                  ? `<img src="${escapeHtml(activeImg)}" alt="${escapeHtml(prod.name)}" onclick="openLightbox('${escapeHtml(activeImg)}')"
+                          class="w-full h-full object-cover cursor-zoom-in" />`
+                  : `<div class="w-full h-full flex items-center justify-center text-brand-600">No Image Available</div>`
+                }
+                ${activeImg ? `<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-black/65 text-white text-xs">Tap photo to zoom</span>` : ''}
+              </div>
+
+              ${images.length > 1 ? `
+                <div class="grid grid-cols-4 sm:grid-cols-5 gap-2.5 mt-4">
+                  ${images.map((img, idx) => `
+                    <button onclick="state.activePhotoIdx=${idx}; render();"
+                            class="aspect-square rounded-xl overflow-hidden border-2 transition ${idx === state.activePhotoIdx ? 'border-emeraldDeep ring-2 ring-emeraldDeep/30' : 'border-transparent opacity-75 hover:opacity-100'}">
+                      <img src="${escapeHtml(img)}" alt="Thumbnail ${idx + 1}" class="w-full h-full object-cover" />
+                    </button>
+                  `).join('')}
+                </div>` : ''}
+            </div>
+
+            <!-- Product Info -->
+            <div class="p-6 sm:p-10 flex flex-col justify-between">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-3">
+                  <span class="px-3 py-1 rounded-full text-xs font-bold ${prod.available ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+                    ${prod.available ? '● Available for Rent' : '● Currently Booked'}
+                  </span>
+                </div>
+
+                <h1 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep leading-tight">${escapeHtml(prod.name)}</h1>
+
+                <div class="mt-4 pb-5 border-b border-brand-100">
+                  <span class="text-3xl font-bold text-brand-700">₹${Number(prod.price).toLocaleString('en-IN')}</span>
+                  <span class="text-sm text-brand-600 ml-1">/ ${escapeHtml(prod.unit || 'per day')}</span>
+                </div>
+
+                <div class="mt-5">
+                  <h3 class="text-xs font-bold uppercase tracking-wider text-brand-600 mb-2">Description &amp; Specifications</h3>
+                  <p class="text-sm sm:text-base text-brand-900/90 leading-relaxed whitespace-pre-line">
+                    ${escapeHtml(prod.description || "Contact Tijo's Puthur Stores Rental center for full dimensions, setup requirements, and package options.")}
+                  </p>
+                </div>
+
+                ${assignedCats.length > 0 ? `
+                  <div class="mt-6">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-brand-600 mb-2">Suitable For Occasions</h3>
+                    <div class="flex flex-wrap gap-2">
+                      ${assignedCats.map(c => `
+                        <button onclick="openCategory('${escapeHtml(c.id)}')"
+                                class="px-3 py-1 rounded-full bg-brand-100 text-emeraldDeep text-xs font-semibold hover:bg-brand-200 transition">
+                          ${escapeHtml(c.name)}
+                        </button>
+                      `).join('')}
+                    </div>
+                  </div>` : ''}
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-brand-100 space-y-3">
+                <button onclick="addToCart('${escapeHtml(prod.id)}', 1); openCartView();"
+                        class="w-full py-4 px-6 rounded-2xl bg-emeraldDeep hover:bg-emerald-900 text-white font-bold text-base shadow-lg flex items-center justify-center gap-2 transition">
+                  <span>Add to Enquiry &amp; Checkout</span>
+                </button>
+                <a href="${buildWhatsAppLink(prod.name, currentCat ? currentCat.name : '')}" target="_blank" rel="noopener"
+                   class="w-full py-3 px-6 rounded-2xl bg-[#1ebe5d] hover:bg-[#18a34e] text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+                  <span>Quick WhatsApp Enquiry</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCart(container) {
+      const itemsWithDetails = state.cart.map(cartItem => {
+        const prod = state.products.find(p => p.id === cartItem.productId);
+        return { ...cartItem, product: prod };
+      }).filter(i => i.product);
+
+      const todayStr = new Date().toISOString().split('T')[0];
+
+      container.innerHTML = `
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <button onclick="navigateHome()" class="text-sm font-semibold text-emeraldDeep hover:text-brand-600 inline-flex items-center gap-1 mb-6">
+            ← Continue Browsing Rentals
+          </button>
+
+          <h1 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep mb-2">Customer Enquiry Form</h1>
+          <p class="text-sm text-brand-700 mb-8">Review your selected products, quantities, and submit your event details directly to our WhatsApp number (9495685038).</p>
+
+          ${itemsWithDetails.length === 0 ? `
+            <div class="bg-white rounded-3xl border border-brand-200 p-12 text-center shadow-sm">
+              <div class="w-16 h-16 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center mx-auto text-3xl mb-4">🛒</div>
+              <h2 class="font-serif text-2xl font-bold text-emeraldDeep">Your Enquiry Cart is Empty</h2>
+              <p class="text-sm text-brand-700 mt-2 max-w-md mx-auto">Explore our categories and add rental products with quantities to send a combined WhatsApp enquiry.</p>
+              <button onclick="navigateHome()" class="mt-6 px-6 py-3 rounded-xl bg-emeraldDeep text-white text-sm font-bold hover:bg-emerald-900 transition">
+                Browse Occasions
+              </button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <!-- Selected Products List -->
+              <div class="lg:col-span-1 space-y-4">
+                <h3 class="font-serif text-xl font-bold text-emeraldDeep">Selected Products (${itemsWithDetails.length})</h3>
+                <div class="bg-white rounded-2xl border border-brand-200 p-4 space-y-4 shadow-sm">
+                  ${itemsWithDetails.map(item => {
+                    const thumb = item.product.images?.[0] || '';
+                    const itemTotal = Number(item.product.price) * item.quantity;
+                    return `
+                      <div class="flex items-center gap-3 pb-3.5 border-b border-brand-100 last:border-0 last:pb-0">
+                        <img src="${escapeHtml(thumb)}" alt="" class="w-16 h-16 rounded-xl object-cover bg-brand-100 shrink-0" />
+                        <div class="min-w-0 flex-1">
+                          <h4 class="font-bold text-sm text-emeraldDeep truncate">${escapeHtml(item.product.name)}</h4>
+                          <p class="text-xs text-brand-700 font-medium">₹${Number(item.product.price).toLocaleString('en-IN')} / unit</p>
+                          <div class="flex items-center justify-between mt-2">
+                            <div class="flex items-center border border-brand-200 rounded-lg overflow-hidden bg-brand-50">
+                              <button onclick="updateCartItemQty('${escapeHtml(item.productId)}', -1)" class="px-2 py-0.5 text-xs font-bold hover:bg-brand-200">-</button>
+                              <span class="px-2.5 py-0.5 text-xs font-bold">${item.quantity}</span>
+                              <button onclick="updateCartItemQty('${escapeHtml(item.productId)}', 1)" class="px-2 py-0.5 text-xs font-bold hover:bg-brand-200">+</button>
+                            </div>
+                            <button onclick="removeFromCart('${escapeHtml(item.productId)}')" class="text-xs text-rose-600 font-semibold hover:underline">Remove</button>
+                          </div>
+                        </div>
+                      </div>`;
+                  }).join('')}
+
+                  <div class="pt-3 border-t border-brand-200 flex items-center justify-between text-sm font-bold text-emeraldDeep">
+                    <span>Estimated Subtotal:</span>
+                    <span>₹${itemsWithDetails.reduce((sum, i) => sum + (Number(i.product.price) * i.quantity), 0).toLocaleString('en-IN')}</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Enquiry Details Form -->
+              <div class="lg:col-span-2">
+                <div class="bg-white rounded-3xl border border-brand-200 p-6 sm:p-8 shadow-sm">
+                  <h3 class="font-serif text-2xl font-bold text-emeraldDeep mb-6">Enter Your Booking &amp; Function Details</h3>
+
+                  <form onsubmit="handleSendWhatsAppEnquiry(event)" class="space-y-5">
+                    <div>
+                      <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Customer Full Name *</label>
+                      <input id="enqName" type="text" required placeholder="e.g. Rajesh Kumar"
+                             class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep" />
+                    </div>
+
+                    <div>
+                      <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Full Address (Pavaratty / Kerala) *</label>
+                      <textarea id="enqAddress" rows="2" required placeholder="House name, Street, Landmark, Pavaratty..."
+                                class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep"></textarea>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div>
+                        <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Function Date *</label>
+                        <input id="enqDate" type="date" required min="${todayStr}"
+                               class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep" />
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold uppercase text-brand-700 mb-1.5">Function Type *</label>
+                        <select id="enqType" required class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm bg-white focus:outline-none focus:border-emeraldDeep">
+                          <option value="">Select Function Type</option>
+                          ${state.categories.map(c => `<option value="${escapeHtml(c.name)}">${escapeHtml(c.name)}</option>`).join('')}
+                          <option value="Other Function">Other Function</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="pt-4">
+                      <button type="submit"
+                              class="w-full py-4 px-6 rounded-2xl bg-[#1ebe5d] hover:bg-[#18a34e] text-white font-bold text-base shadow-xl flex items-center justify-center gap-3 transition">
+                        <span>Send WhatsApp Enquiry to 9495685038</span>
+                      </button>
+                      <p class="text-xs text-center text-brand-700 mt-3">
+                        Clicking this will instantly open WhatsApp with your complete enquiry formatted and ready to send!
+                      </p>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          `}
+        </div>
+      `;
+    }
+
+    function handleSendWhatsAppEnquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('enqName').value.trim();
+      const address = document.getElementById('enqAddress').value.trim();
+      const date = document.getElementById('enqDate').value;
+      const type = document.getElementById('enqType').value;
+
+      if (!name || !address || !date || !type) {
+        return showToast('Please fill in all required fields.');
+      }
+
+      if (state.cart.length === 0) {
+        return showToast('Your cart is empty.');
+      }
+
+      const itemsDetails = state.cart.map(cartItem => {
+        const prod = state.products.find(p => p.id === cartItem.productId);
+        return prod ? `• ${prod.name} (Qty: ${cartItem.quantity})` : null;
+      }).filter(Boolean).join('\n');
+
+      const message = `Hello Tijo's Puthur Stores Rental center,\n\nI would like to enquire about event rentals for my upcoming function.\n\n` +
+        `👤 *Customer Name:* ${name}\n` +
+        `📍 *Full Address:* ${address}\n` +
+        `📅 *Function Date:* ${date}\n` +
+        `🎉 *Function Type:* ${type}\n\n` +
+        `📦 *Selected Products & Quantities:*\n${itemsDetails}\n\n` +
+        `Please confirm availability and rental pricing. Thank you!`;
+
+      const waUrl = `https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, '_blank');
+      showToast('Opening WhatsApp with your enquiry...');
+    }
+
+    // =========================================================================
+    // ADMIN DASHBOARD & SUPABASE AUTH
+    // =========================================================================
+    async function handleAdminLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('adminEmail').value.trim();
+      const password = document.getElementById('adminPassword').value;
+      const btn = document.getElementById('loginSubmitBtn');
+      btn.disabled = true;
+      btn.textContent = 'Signing in...';
+
+      try {
+        const { data, error } = await supabaseClient.auth.signInWithPassword({ email, password });
+        if (error) {
+          showToast('Login failed: ' + error.message);
+          btn.disabled = false;
+          btn.textContent = 'Sign In to Dashboard';
+          return;
+        }
+        state.adminUser = data.user;
+        showToast("Welcome back to Tijo's Puthur Stores Rental center Admin!");
+        await loadCatalogData();
+      } catch (err) {
+        showToast('Network error: ' + err.message);
+        btn.disabled = false;
+        btn.textContent = 'Sign In to Dashboard';
+      }
+    }
+
+    async function handleAdminLogout() {
+      await supabaseClient.auth.signOut();
+      state.adminUser = null;
+      showToast('Logged out safely.');
+      render();
+    }
+
+    function compressImageFile(file) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            const maxDim = 1280;
+            let w = img.width, h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w > h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+              else { w = Math.round((w * maxDim) / h); h = maxDim; }
+            }
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, w, h);
+            canvas.toBlob((blob) => resolve(blob || file), 'image/jpeg', 0.82);
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handlePhotoUpload(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+      showToast(`Uploading ${files.length} photo(s)...`);
+
+      for (const file of files) {
+        const compressed = await compressImageFile(file);
+        const fileName = `item_${Date.now()}_${Math.random().toString(36).slice(2, 8)}.jpg`;
+        const { error } = await supabaseClient.storage
+          .from(STORAGE_BUCKET)
+          .upload(fileName, compressed, { contentType: 'image/jpeg', upsert: false });
+
+        if (error) {
+          showToast('Upload error: ' + error.message);
+          continue;
+        }
+        const { data: pubData } = supabaseClient.storage.from(STORAGE_BUCKET).getPublicUrl(fileName);
+        if (pubData?.publicUrl) {
+          state.draftImages.push(pubData.publicUrl);
+        }
+      }
+      renderAdminProductFormPreview();
+      showToast('Photos uploaded!');
+    }
+
+    function removeDraftImage(idx) {
+      state.draftImages.splice(idx, 1);
+      renderAdminProductFormPreview();
+    }
+
+    function renderAdminProductFormPreview() {
+      const box = document.getElementById('draftPhotosPreview');
+      if (!box) return;
+      box.innerHTML = state.draftImages.map((url, idx) => `
+        <div class="relative aspect-square rounded-xl overflow-hidden border border-brand-200 group">
+          <img src="${escapeHtml(url)}" class="w-full h-full object-cover" />
+          <button type="button" onclick="removeDraftImage(${idx})"
+                  class="absolute top-1 right-1 w-6 h-6 rounded-full bg-rose-600 text-white text-xs font-bold flex items-center justify-center shadow">
+            ×
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function startNewProduct() {
+      state.editingProductId = null;
+      state.draftImages = [];
+      render();
+    }
+
+    function startEditProduct(prodId) {
+      const prod = state.products.find(p => p.id === prodId);
+      if (!prod) return;
+      state.editingProductId = prod.id;
+      state.draftImages = Array.isArray(prod.images) ? [...prod.images] : [];
+      render();
+      document.getElementById('productFormSection')?.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    async function handleSaveProduct(e) {
+      e.preventDefault();
+      const name = document.getElementById('prodName').value.trim();
+      const price = Number(document.getElementById('prodPrice').value || 0);
+      const unit = document.getElementById('prodUnit').value.trim() || 'per day';
+      const available = document.getElementById('prodAvailable').checked;
+      const description = document.getElementById('prodDesc').value.trim();
+      const checkedFns = Array.from(document.querySelectorAll('input[name="prodFunctions"]:checked')).map(el => el.value);
+
+      if (!name) return showToast('Please enter a product name.');
+      if (checkedFns.length === 0) return showToast('Select at least one occasion/function.');
+
+      const payload = {
+        id: state.editingProductId || 'prod_' + Date.now(),
+        name,
+        price,
+        unit,
+        available,
+        functions: checkedFns,
+        description,
+        images: state.draftImages
+      };
+
+      const { error } = await supabaseClient.from('products').upsert(payload);
+      if (error) {
+        return showToast('Save error: ' + error.message);
+      }
+
+      state.editingProductId = null;
+      state.draftImages = [];
+      showToast('Product saved to live store!');
+      await loadCatalogData();
+    }
+
+    async function handleDeleteProduct(prodId) {
+      if (!confirm('Delete this product permanently?')) return;
+      const { error } = await supabaseClient.from('products').delete().eq('id', prodId);
+      if (error) return showToast('Delete error: ' + error.message);
+      showToast('Product removed.');
+      await loadCatalogData();
+    }
+
+    async function handleToggleAvailability(prodId, currentVal) {
+      const { error } = await supabaseClient.from('products').update({ available: !currentVal }).eq('id', prodId);
+      if (error) return showToast('Update error: ' + error.message);
+      showToast('Availability updated!');
+      await loadCatalogData();
+    }
+
+    async function handleSaveCategory(e) {
+      e.preventDefault();
+      const name = document.getElementById('catName').value.trim();
+      const tagline = document.getElementById('catTagline').value.trim();
+      let image = document.getElementById('catImageUrl').value.trim();
+      const fileInput = document.getElementById('catImageFile');
+
+      if (!name) return showToast('Please enter a category name.');
+
+      if (fileInput?.files?.length > 0) {
+        const compressed = await compressImageFile(fileInput.files[0]);
+        const fileName = `cat_${Date.now()}.jpg`;
+        const { error: upErr } = await supabaseClient.storage.from(STORAGE_BUCKET).upload(fileName, compressed, { contentType: 'image/jpeg' });
+        if (!upErr) {
+          const { data: pubData } = supabaseClient.storage.from(STORAGE_BUCKET).getPublicUrl(fileName);
+          if (pubData?.publicUrl) image = pubData.publicUrl;
+        }
+      }
+
+      const id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+      const { error } = await supabaseClient.from('categories').upsert({
+        id,
+        name,
+        tagline,
+        image: image || DEFAULT_CATEGORIES[0].image
+      });
+
+      if (error) return showToast('Category error: ' + error.message);
+      showToast('Category saved!');
+      await loadCatalogData();
+    }
+
+    async function handleDeleteCategory(catId) {
+      if (!confirm('Remove this function category?')) return;
+      const { error } = await supabaseClient.from('categories').delete().eq('id', catId);
+      if (error) return showToast('Error: ' + error.message);
+      showToast('Category deleted.');
+      await loadCatalogData();
+    }
+
+    function renderAdmin(container) {
+      if (!state.adminUser) {
+        container.innerHTML = `
+          <div class="max-w-md mx-auto px-4 py-16">
+            <div class="bg-white rounded-3xl border border-brand-200 p-8 shadow-sm">
+              <div class="w-12 h-12 rounded-2xl bg-emeraldDeep text-brand-200 flex items-center justify-center mb-4">🔒</div>
+              <h1 class="font-serif text-3xl font-bold text-emeraldDeep">Owner Admin Login</h1>
+              <p class="text-sm text-brand-700 mt-1">Sign in with your Supabase Admin email &amp; password to manage products, photos, and prices.</p>
+
+              <form onsubmit="handleAdminLogin(event)" class="mt-6 space-y-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Admin Email</label>
+                  <input id="adminEmail" type="email" required placeholder="your-email@example.com"
+                         class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Password</label>
+                  <input id="adminPassword" type="password" required placeholder="••••••••"
+                         class="w-full px-4 py-3 rounded-xl border border-brand-200 text-sm focus:outline-none focus:border-emeraldDeep" />
+                </div>
+                <button id="loginSubmitBtn" type="submit"
+                        class="w-full py-3.5 rounded-xl bg-emeraldDeep text-white font-bold text-sm hover:opacity-95 transition">
+                  Sign In to Dashboard
+                </button>
+              </form>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const editingProd = state.editingProductId ? state.products.find(p => p.id === state.editingProductId) : null;
+
+      container.innerHTML = `
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-brand-200">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">● Live Cloud Connected</span>
+              <h1 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep">Store Management Dashboard</h1>
+              <p class="text-xs text-brand-700 mt-0.5">Signed in as ${escapeHtml(state.adminUser.email)}</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button onclick="navigateHome()" class="px-4 py-2 rounded-xl border border-brand-300 bg-white text-sm font-semibold text-brand-900">
+                View Storefront
+              </button>
+              <button onclick="handleAdminLogout()" class="px-4 py-2 rounded-xl bg-rose-600 text-white text-sm font-semibold">
+                Sign Out
+              </button>
+            </div>
+          </div>
+
+          <!-- Admin Tabs -->
+          <div class="flex gap-2 mt-6">
+            <button onclick="state.adminTab='products'; render();"
+                    class="px-5 py-2.5 rounded-xl text-sm font-bold ${state.adminTab === 'products' ? 'bg-emeraldDeep text-white' : 'bg-white border border-brand-200 text-brand-900'}">
+              Products (${state.products.length})
+            </button>
+            <button onclick="state.adminTab='categories'; render();"
+                    class="px-5 py-2.5 rounded-xl text-sm font-bold ${state.adminTab === 'categories' ? 'bg-emeraldDeep text-white' : 'bg-white border border-brand-200 text-brand-900'}">
+              Function Categories (${state.categories.length})
+            </button>
+          </div>
+
+          ${state.adminTab === 'products' ? `
+            <!-- Add / Edit Product Form -->
+            <div id="productFormSection" class="bg-white rounded-2xl border border-brand-200 p-6 mt-6 shadow-sm">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="font-serif text-2xl font-bold text-emeraldDeep">
+                  ${editingProd ? 'Edit Product: ' + escapeHtml(editingProd.name) : 'Add New Rental Product'}
+                </h2>
+                ${editingProd ? `<button onclick="startNewProduct()" class="text-xs font-semibold text-brand-700 underline">+ Cancel Edit &amp; Add New</button>` : ''}
+              </div>
+
+              <form onsubmit="handleSaveProduct(event)" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                  <div>
+                    <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Product Name *</label>
+                    <input id="prodName" type="text" required value="${escapeHtml(editingProd?.name || '')}"
+                           placeholder="e.g. Royal Brass Nilavilakku Set"
+                           class="w-full px-4 py-2.5 rounded-xl border border-brand-200 text-sm" />
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-3">
+                    <div>
+                      <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Rental Price (₹) *</label>
+                      <input id="prodPrice" type="number" min="0" required value="${editingProd ? Number(editingProd.price) : ''}"
+                             placeholder="1500"
+                             class="w-full px-4 py-2.5 rounded-xl border border-brand-200 text-sm" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Pricing Unit</label>
+                      <input id="prodUnit" type="text" value="${escapeHtml(editingProd?.unit || 'per day')}"
+                             placeholder="per day / per event"
+                             class="w-full px-4 py-2.5 rounded-xl border border-brand-200 text-sm" />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Description</label>
+                    <textarea id="prodDesc" rows="3" placeholder="Size, color, material, and what is included..."
+                              class="w-full px-4 py-2.5 rounded-xl border border-brand-200 text-sm">${escapeHtml(editingProd?.description || '')}</textarea>
+                  </div>
+
+                  <label class="inline-flex items-center gap-2.5 cursor-pointer pt-1">
+                    <input id="prodAvailable" type="checkbox" ${editingProd ? (editingProd.available ? 'checked' : '') : 'checked'} class="w-4 h-4 rounded text-emeraldDeep" />
+                    <span class="text-sm font-semibold text-brand-900">Available for Rent right now</span>
+                  </label>
+                </div>
+
+                <div class="space-y-4">
+                  <div>
+                    <label class="block text-xs font-bold uppercase text-brand-700 mb-2">Assign to Occasions / Functions * (Select one or more)</label>
+                    <div class="grid grid-cols-2 gap-2 bg-brand-50 p-3.5 rounded-xl border border-brand-200 max-h-48 overflow-y-auto">
+                      ${state.categories.map(cat => {
+                        const checked = editingProd && Array.isArray(editingProd.functions) && editingProd.functions.includes(cat.id);
+                        return `
+                          <label class="inline-flex items-center gap-2 text-sm text-brand-900 cursor-pointer">
+                            <input type="checkbox" name="prodFunctions" value="${escapeHtml(cat.id)}" ${checked ? 'checked' : ''} class="rounded text-emeraldDeep" />
+                            <span>${escapeHtml(cat.name)}</span>
+                          </label>`;
+                      }).join('')}
+                    </div>
+                  </div>
+
+                  <div>
+                    <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Upload Product Photos (Multiple allowed)</label>
+                    <input type="file" accept="image/*" multiple onchange="handlePhotoUpload(event)"
+                           class="block w-full text-sm text-brand-800 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-emeraldDeep file:text-white hover:file:opacity-90" />
+                    <div id="draftPhotosPreview" class="grid grid-cols-4 gap-2.5 mt-3"></div>
+                  </div>
+                </div>
+
+                <div class="md:col-span-2 pt-2">
+                  <button type="submit" class="px-6 py-3 rounded-xl bg-emeraldDeep text-white font-bold text-sm hover:opacity-95 shadow">
+                    ${editingProd ? 'Update Product' : 'Save & Publish Product'}
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Existing Products List -->
+            <div class="mt-8">
+              <h3 class="font-serif text-2xl font-bold text-emeraldDeep mb-4">Uploaded Rental Products (${state.products.length})</h3>
+              ${state.products.length === 0 ? `
+                <div class="bg-white rounded-2xl border border-brand-200 p-8 text-center text-sm text-brand-700">
+                  No products added yet. Use the form above to upload your first rental item and photos!
+                </div>
+              ` : `
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                  ${state.products.map(prod => {
+                    const thumb = prod.images?.[0] || '';
+                    const fnNames = state.categories.filter(c => prod.functions?.includes(c.id)).map(c => c.name).join(', ');
+                    return `
+                      <div class="bg-white rounded-2xl border border-brand-200 p-4 flex flex-col justify-between gap-4">
+                        <div class="flex gap-3.5">
+                          <img src="${escapeHtml(thumb)}" alt="" class="w-20 h-20 rounded-xl object-cover bg-brand-100 shrink-0" />
+                          <div class="min-w-0">
+                            <h4 class="font-bold text-emeraldDeep truncate">${escapeHtml(prod.name)}</h4>
+                            <p class="text-sm font-bold text-brand-700">₹${Number(prod.price).toLocaleString('en-IN')} / ${escapeHtml(prod.unit || 'per day')}</p>
+                            <p class="text-xs text-brand-600 mt-1 line-clamp-2">Functions: ${escapeHtml(fnNames || 'None')}</p>
+                          </div>
+                        </div>
+                        <div class="flex items-center justify-between pt-3 border-t border-brand-100 text-xs font-semibold">
+                          <button onclick="handleToggleAvailability('${escapeHtml(prod.id)}', ${!!prod.available})"
+                                  class="px-2.5 py-1 rounded-lg ${prod.available ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'}">
+                            ${prod.available ? '● Available' : '● Booked'}
+                          </button>
+                          <div class="flex gap-2">
+                            <button onclick="startEditProduct('${escapeHtml(prod.id)}')" class="px-3 py-1 rounded-lg bg-brand-100 text-brand-900">Edit</button>
+                            <button onclick="handleDeleteProduct('${escapeHtml(prod.id)}')" class="px-3 py-1 rounded-lg bg-rose-50 text-rose-700">Delete</button>
+                          </div>
+                        </div>
+                      </div>`;
+                  }).join('')}
+                </div>
+              `}
+            </div>
+          ` : `
+            <!-- Manage Categories -->
+            <div class="bg-white rounded-2xl border border-brand-200 p-6 mt-6 shadow-sm">
+              <h2 class="font-serif text-2xl font-bold text-emeraldDeep mb-4">Add or Update Function Category</h2>
+              <form onsubmit="handleSaveCategory(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Occasion Name *</label>
+                  <input id="catName" type="text" required placeholder="e.g. Haldi Ceremony" class="w-full px-3.5 py-2.5 rounded-xl border border-brand-200 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Short Subtitle</label>
+                  <input id="catTagline" type="text" placeholder="Floral seating & yellow decor" class="w-full px-3.5 py-2.5 rounded-xl border border-brand-200 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase text-brand-700 mb-1">Cover Photo (Upload or URL)</label>
+                  <input id="catImageFile" type="file" accept="image/*" class="block w-full text-xs mb-1.5" />
+                  <input id="catImageUrl" type="url" placeholder="Or paste image URL..." class="w-full px-3 py-1.5 rounded-lg border border-brand-200 text-xs" />
+                </div>
+                <div class="sm:col-span-3">
+                  <button type="submit" class="px-5 py-2.5 rounded-xl bg-emeraldDeep text-white font-bold text-sm">Save Category</button>
+                </div>
+              </form>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+                ${state.categories.map(cat => `
+                  <div class="border border-brand-200 rounded-xl overflow-hidden bg-brand-50/50">
+                    <img src="${escapeHtml(cat.image)}" class="w-full h-32 object-cover" />
+                    <div class="p-3 flex items-center justify-between">
+                      <div>
+                        <p class="font-bold text-sm text-emeraldDeep">${escapeHtml(cat.name)}</p>
+                        <p class="text-xs text-brand-700 line-clamp-1">${escapeHtml(cat.tagline || '')}</p>
+                      </div>
+                      <button onclick="handleDeleteCategory('${escapeHtml(cat.id)}')" class="text-xs text-rose-600 font-semibold px-2 py-1">Delete</button>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          `}
+        </div>
+      `;
+
+      if (state.adminTab === 'products') {
+        renderAdminProductFormPreview();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
